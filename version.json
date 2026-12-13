@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
-  "download_url": "https://github.com/phuoclam095-bot/recovery-studio-updates/releases/download/v1.0.0/ProMediaRecoveryStudio.exe",
-  "changelog": "Bản phát hành đầu tiên v1.0.0"
+  "version": "1.0.1",
+  "download_url": "https://github.com/phuoclam095-bot/recovery-studio-updates/releases/download/v1.0.1/ProMediaRecoveryStudio.exe",
+  "changelog": "Cập nhật v1.0.1: Hỗ trợ mở nhanh từ web (pmrs://) và tối ưu ổn định."
 }
